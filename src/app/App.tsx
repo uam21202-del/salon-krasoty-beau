@@ -55,11 +55,11 @@ const SERVICE_HIGHLIGHTS = [
 ];
 
 const SPECIALISTS = [
-  { id: 1, name: "Аня Сорокина", role: "Мастер маникюра", rating: 4.9, reviews: 124, img: "photo-1534528741775-53994a69daeb" },
-  { id: 2, name: "Мария Волкова", role: "Стилист-колорист", rating: 4.8, reviews: 98, img: "photo-1531746020798-e6953c6e8e04" },
-  { id: 3, name: "Елена Карпова", role: "Косметолог", rating: 5.0, reviews: 87, img: "photo-1524504388940-b1c1722653e1" },
-  { id: 4, name: "Ольга Нестерова", role: "Визажист", rating: 4.7, reviews: 156, img: "photo-1529626455594-4ff0802cfb7e" },
-  { id: 5, name: "София Морозова", role: "Бровист", rating: 4.9, reviews: 203, img: "photo-1488426862026-3ee34a7d66df" },
+  { id: 1, name: "Аня —", role: "Мастер маникюра", rating: 4.9, reviews: 124, img: "photo-1534528741775-53994a69daeb" },
+  { id: 2, name: "Мария —", role: "Стилист-колорист", rating: 4.8, reviews: 98, img: "photo-1531746020798-e6953c6e8e04" },
+  { id: 3, name: "Елена —", role: "Косметолог", rating: 5.0, reviews: 87, img: "photo-1524504388940-b1c1722653e1" },
+  { id: 4, name: "Ольга —", role: "Визажист", rating: 4.7, reviews: 156, img: "photo-1529626455594-4ff0802cfb7e" },
+  { id: 5, name: "София —", role: "Бровист", rating: 4.9, reviews: 203, img: "photo-1488426862026-3ee34a7d66df" },
 ];
 
 const TIME_SLOTS = [
@@ -71,33 +71,33 @@ const TIME_SLOTS = [
 const AVAILABLE_DAYS = [4, 5, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 28, 29, 30];
 
 const APPOINTMENTS = [
-  { time: "09:00", client: "Алина Козлова", phone: "+7 916 234-55-12", service: "Маникюр классический", specialist: "Аня Сорокина", status: "confirmed" },
-  { time: "10:30", client: "Виктория Лебедева", phone: "+7 903 881-02-47", service: "Стрижка авторская", specialist: "Мария Волкова", status: "pending" },
-  { time: "11:00", client: "Наталья Иванова", phone: "+7 925 667-33-90", service: "Косметологический уход", specialist: "Елена Карпова", status: "done" },
-  { time: "12:30", client: "Диана Смирнова", phone: "+7 916 115-78-23", service: "Архитектура бровей", specialist: "София Морозова", status: "confirmed" },
-  { time: "14:00", client: "Ксения Орлова", phone: "+7 903 442-91-56", service: "Педикюр spa", specialist: "Аня Сорокина", status: "pending" },
-  { time: "15:30", client: "Анастасия Петрова", phone: "+7 925 773-44-18", service: "Окрашивание", specialist: "Мария Волкова", status: "done" },
-  { time: "16:00", client: "Марина Соколова", phone: "+7 916 558-12-34", service: "Вечерний макияж", specialist: "Ольга Нестерова", status: "confirmed" },
-  { time: "17:30", client: "Полина Белова", phone: "+7 903 229-67-81", service: "Биоревитализация", specialist: "Елена Карпова", status: "pending" },
+  { time: "09:00", client: "Алина Козлова", phone: "—", service: "Маникюр классический", specialist: "Аня —", status: "confirmed" },
+  { time: "10:30", client: "Виктория Лебедева", phone: "—", service: "Стрижка авторская", specialist: "Мария —", status: "pending" },
+  { time: "11:00", client: "Наталья Иванова", phone: "—", service: "Косметологический уход", specialist: "Елена —", status: "done" },
+  { time: "12:30", client: "Диана Смирнова", phone: "—", service: "Архитектура бровей", specialist: "София —", status: "confirmed" },
+  { time: "14:00", client: "Ксения Орлова", phone: "—", service: "Педикюр spa", specialist: "Аня —", status: "pending" },
+  { time: "15:30", client: "Анастасия Петрова", phone: "—", service: "Окрашивание", specialist: "Мария —", status: "done" },
+  { time: "16:00", client: "Марина Соколова", phone: "—", service: "Вечерний макияж", specialist: "Ольга —", status: "confirmed" },
+  { time: "17:30", client: "Полина Белова", phone: "—", service: "Биоревитализация", specialist: "Елена —", status: "pending" },
 ];
 
 const SCHEDULE: Record<string, { start: number; end: number; client: string; service: string }[]> = {
-  "Аня Сорокина": [
+  "Аня —": [
     { start: 9, end: 10, client: "Алина К.", service: "Маникюр" },
     { start: 14, end: 15.25, client: "Ксения О.", service: "Педикюр" },
   ],
-  "Мария Волкова": [
+  "Мария —": [
     { start: 10.5, end: 12, client: "Виктория Л.", service: "Стрижка" },
     { start: 15.5, end: 17.5, client: "Анастасия П.", service: "Окрашивание" },
   ],
-  "Елена Карпова": [
+  "Елена —": [
     { start: 11, end: 12.25, client: "Наталья И.", service: "Косметология" },
     { start: 17.5, end: 18.5, client: "Полина Б.", service: "Биоревитализация" },
   ],
-  "Ольга Нестерова": [
+  "Ольга —": [
     { start: 16, end: 17, client: "Марина С.", service: "Макияж" },
   ],
-  "София Морозова": [
+  "София —": [
     { start: 12.5, end: 13.25, client: "Диана С.", service: "Брови" },
   ],
 };
