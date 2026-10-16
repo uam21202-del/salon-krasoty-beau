@@ -314,7 +314,7 @@ function HeroSection({ onBook }: { onBook: () => void }) {
           className="relative z-10"
         >
           <p className="text-[11px] uppercase tracking-[0.28em] text-white/60 mb-8 font-medium">
-            Москва · Патриаршие пруды
+            Салон красоты и стиля
           </p>
           <h1
             className="font-light text-white mb-5 leading-[1.04]"
@@ -891,7 +891,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div>
             <p className="text-[22px] font-light tracking-[0.14em] text-white mb-2">BEAU</p>
-            <p className="text-[14px] text-white/40">Москва, ул. Малая Бронная, 22</p>
+            <p className="text-[14px] text-white/40">Здесь будет адрес салона</p>
           </div>
           <div className="flex items-center gap-8 flex-wrap">
             {["Instagram", "Telegram", "+7 495 000-00-00"].map((link) => (
