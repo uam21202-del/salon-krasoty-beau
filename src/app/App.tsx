@@ -959,7 +959,7 @@ function ClientSite() {
 // ─── ADMIN: Login ─────────────────────────────────────────────────────────────
 
 function AdminLogin({ onLogin }: { onLogin: () => void }) {
-  const [email, setEmail] = useState("admin@beau.ru");
+  const [email, setEmail] = useState("admin@example.ru");
   const [password, setPassword] = useState("");
   const [shake, setShake] = useState(false);
   const [focusEmail, setFocusEmail] = useState(false);
@@ -1004,7 +1004,7 @@ function AdminLogin({ onLogin }: { onLogin: () => void }) {
                 setter: setEmail,
                 focused: focusEmail,
                 setFocused: setFocusEmail,
-                placeholder: "admin@beau.ru",
+                placeholder: "admin@example.ru",
               },
               {
                 label: "Пароль",
